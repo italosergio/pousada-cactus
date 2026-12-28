@@ -37,3 +37,5 @@ footer{background:#102b19;color:#f4eed9;text-align:center;padding:3rem 1rem}foot
 .hero{min-height:auto;overflow:hidden;background:#173d24;padding:34svh 1rem 1.6rem}
 .hero-bg{height:118svh;top:-34svh;object-position:64% 50%}
 .hero-card{padding:1.5rem}.hero-logo{height:88px}.brand img{filter:drop-shadow(0 1px 8px rgba(244,238,217,.95))}.btn.big{padding:.95rem 1.15rem;font-size:1rem}}
+
+.hero picture{display:contents}

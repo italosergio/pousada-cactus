@@ -12,7 +12,7 @@ export default function App(){
     <a className="btn small" href="#reserva">Reservar</a>
   </header>
   <main id="inicio">
-   <section className="hero"><img className="hero-bg" src="/images/hero-lencois.webp" alt="Lagoa entre dunas dos Lençóis Maranhenses ao pôr do sol" fetchPriority="high"/>
+   <section className="hero"><picture><source media="(max-width:820px)" srcSet="/images/hero-lencois-mobile.webp"/><img className="hero-bg" src="/images/hero-lencois.webp" alt="Lagoa entre dunas dos Lençóis Maranhenses ao pôr do sol" fetchPriority="high"/></picture>
     <div className="hero-card"><img src="/images/logo-cactus.webp" alt="" className="hero-logo"/>
      <p className="eyebrow">Barreirinhas · Maranhão</p>
      <h1>Hospede-se a poucos metros do centro</h1>
